@@ -17,8 +17,8 @@ FROM --platform=linux/amd64 ${DEBIAN_IMAGE} AS bitcoin
 # different download fails the build. To update: change both lines together.
 # The weekly upstream check (.github/workflows/upstream-check.yml) does this
 # check for each new version and lists the signers in its PR.
-ARG BITCOIN_VERSION=32.1
-ARG BITCOIN_SHA256=61545c17c3120fb7412f896d248b11993af04ec8817aad3649c55b2afb044963
+ARG BITCOIN_VERSION=32.2
+ARG BITCOIN_SHA256=e0e6c28d2e692fc1ba9f8c2878bf34af58fbbef675c6b5f5eec144ff6b3a1294
 RUN apt-get update \
     && apt-get install -y --no-install-recommends ca-certificates curl \
     && rm -rf /var/lib/apt/lists/*
